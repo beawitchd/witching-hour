@@ -1,10 +1,6 @@
 {
   "files": [
     {
-      "path": "content/mods/alfinolib.json",
-      "sha1": "5161b6d883e61d5e8fc02bff6a1edda93433838e"
-    },
-    {
       "path": "content/mods/alteration.json",
       "sha1": "87d8874ead8e07c3842e56ce59d206dbd55cf05d"
     },

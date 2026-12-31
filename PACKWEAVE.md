@@ -1,12 +1,11 @@
 # Witching Hour
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 97 mods (21 dependencies), 11 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 96 mods (21 dependencies), 11 resource packs
 
 ## Contents
 
 - [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.12-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.7-neoforge-1.21`
-- [AlfinoLib](https://www.curseforge.com/projects/1554698) `alfinolib-1.1.7-neoforge-1.21.1.jar`
 - [Alteration](https://www.curseforge.com/projects/1830088) `Alteration 2.1.0 Neoforge 1.21.1`
 - [Angel's Weather](https://modrinth.com/project/angels-weather) `1.9.3d`
 - [Artisan Machines](https://modrinth.com/project/artisan-machines) `1.0-NEOFORGE-1.21.1`
