@@ -537,10 +537,6 @@
       "sha1": "3c04f45c210048b5e722b294dcc0d9f073374160"
     },
     {
-      "path": "overrides/config/NoChatReports/README.md",
-      "sha1": "75d98286a0aa3e180708523c8f582a2d23e590b3"
-    },
-    {
       "path": "overrides/config/NoChatRestrictions.json",
       "sha1": "7601980d29c859c2acd075e3ea0efaaa7ed9ff78"
     },
