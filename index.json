@@ -2243,6 +2243,10 @@
     {
       "path": "overrides/options.txt",
       "sha1": "baa20ee87dcb7ae73662cc11e475273a08d15513"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
     }
   ]
 }
