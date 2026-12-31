@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:pocket_jukeboxes",
+	"type": "remi:regex",
+	"regex": ".*pocket_jukebox.*"
+}

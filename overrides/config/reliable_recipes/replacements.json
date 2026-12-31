@@ -1,0 +1,104 @@
+[
+  {
+    "action": "replace_input",
+    "target": "minecraft:leather",
+    "replacement": [
+      "nomansland:bandage"
+    ]
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:stone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": "minecraft:stonecutter"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "minecraft:piston"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "minecraft:dispenser"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "minecraft:dropper"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "manual_labour:pestle"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "manual_labour:mortar"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:cobblestone",
+    "replacement": "#minecraft:stone_crafting_materials",
+    "id": 
+      "minecraft:lever"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "minecraft:tripwire_hook"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "minecraft:hopper"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "minecraft:crafter"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "minecraft:crafter"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "minecraft:piston"
+  },
+  {
+    "action": "replace_input",
+    "target": "minecraft:iron_ingot",
+    "replacement": "minecraft:copper_ingot",
+    "id": 
+      "subterrous:calibrated_redstone_heart"
+  },
+  {
+    "action": "replace_input",
+    "target": "malum:crude_scythe",
+    "replacement": "minecraft:copper_sword"
+  }
+]

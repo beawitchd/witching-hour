@@ -1,0 +1,6 @@
+[
+{
+  "action": "remove",
+  "items": ["malum:crude_scythe", "minecraft:stone_spear", "minecraft:diamond_spear", "minecraft:copper_spear", "minecraft:netherite_spear", "creaturefeature:open_mind", "creaturefeature:flimsyflintlock", "manual_labour:flint_hammer", "minecraft:straw_bed", "minecraft:leather", "minecraft:wooden_shovel", "minecraft:wooden_pickaxe", "minecraft:wooden_axe", "minecraft:wooden_hoe", "minecraft:wooden_sword", "minecraft:wooden_spear", "minecraft:iron_shovel", "minecraft:iron_pickaxe", "minecraft:iron_axe", "minecraft:iron_hoe", "manual_labour:iron_hammer", "minecraft:iron_sword", "minecraft:iron_spear", "minecraft:iron_helmet", "minecraft:iron_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:iron_horse_armor", "minecraft:golden_helmet", "minecraft:golden_chestplate", "minecraft:golden_leggings", "minecraft:golden_boots", "minecraft:golden_shovel", "minecraft:golden_pickaxe", "minecraft:golden_axe", "minecraft:golden_hoe", "manual_labour:golden_hammer", "minecraft:golden_sword", "minecraft:golden_spear", "minecraft:golden_horse_armor", "minecraft:golden_nautilus_armor", "minecraft:iron_nautilus_armor"]
+  }
+]

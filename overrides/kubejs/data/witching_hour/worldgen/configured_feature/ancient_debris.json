@@ -1,0 +1,52 @@
+{
+  "type": "lithostitched:ore",
+  "config": {
+    "size": 3,
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "darkerdepths:darkslate",
+                "minecraft:magma_block"
+              ]
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "down"
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "up"
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "north"
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "east"
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "west"
+            },
+            {
+              "type": "minecraft:has_sturdy_face",
+              "direction": "south"
+            }
+          ]
+        },
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:ancient_debris"
+          }
+        }
+      }
+    ]
+  }
+}

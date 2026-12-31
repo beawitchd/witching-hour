@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:wool",
+	"type": "remi:regex",
+	"regex": ".*wool.*"
+}

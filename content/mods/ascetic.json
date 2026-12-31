@@ -1,0 +1,23 @@
+{
+  "name": "Ascetic",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "E8lQp4Sv",
+      "slug": "ascetic",
+      "versionId": "6MtdSyBa",
+      "versionNumber": "1.0-9",
+      "filename": "Ascetic-1.0-9.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/E8lQp4Sv/versions/6MtdSyBa/Ascetic-1.0-9.jar",
+      "sha1": "5ae20867c661e09161a3e843d0950b82a659bb7b",
+      "sha512": "a536fe2b255c2fbd17f1e80e07e266fc0c4beed1d49b416f35dba89979dd2e1bb6f8c359eaec010865c03b6abf46715ff3027725ec47cdac458b9e4258700422",
+      "fileSize": 167147
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,14 @@
+#Legacy toggle for the seasonal Origins GUI / Orb theme. Only applies when gui_theme = seasonal;
+#set gui_theme instead. false here forces the default texture.
+seasonal_gui = false
+#Origins GUI / Orb of Origin texture theme:
+#  seasonal  = auto by date (June rainbow, October hallow, Dec 24-26 frigid, else default),
+#  default  /  rainbow  /  hallow  /  frigid  /  gilded  = always that texture.
+gui_theme = "seasonal"
+#Layout of the screen for choosing an origin.
+#  origins:classic  = one origin at a time with arrows,
+#  origins:grid  = every origin of the layer in a grid beside its details.
+#Other mods can add more layouts.
+selection_screen = "origins:classic"
+#Screen that opens when you look at your origins. origins:classic is built in; other mods can add more.
+view_screen = "origins:classic"

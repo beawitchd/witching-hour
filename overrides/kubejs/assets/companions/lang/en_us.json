@@ -1,0 +1,10 @@
+{
+	"item.companions.soul_gem": "Enchanted Gem",
+	"block.companions.soul_furnace_block": "Enchanted Furnace",
+	"tooltip.item.companions.big_bread": "A rather curious chunk of bread ideal for experimenting in the Enchanted Furnace.",
+  "tooltip.item.companions.soul_gem": "A radiant gem brimming with the glow of trapped enchantvis.",
+  "tooltip.block.companions.soul_furnace_block": "Consumes enchantvis to smelt resources. Put a filled great chalice on top to charge.",
+  "jei.companions.soul_furnace_item_interaction.title": "Enchanted Furnace Items",
+  "jei.companions.soul_furnace_entity_interaction.title": "Enchanted Furnace Entities",
+  "item.companions.netherite_dagger": "Ceremonial Blade"
+}

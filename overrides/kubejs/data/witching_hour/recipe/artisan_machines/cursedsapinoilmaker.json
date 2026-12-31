@@ -1,0 +1,36 @@
+{
+  "type": "artisan_machines:oil_maker",
+  "chanced_results": [
+    {
+      "chance": 0.1,
+      "stacks": {
+        "identifier": "malum:eldritch_spirit",
+        "count": 1
+      },
+      "stop_on_success": true
+    },
+    {
+      "chance": 0.28,
+      "stacks": {
+        "identifier": "malum:aqueous_spirit",
+        "count": 1
+      },
+      "stop_on_success": true
+    },
+    {
+      "chance": 0.58,
+      "stacks": {
+        "identifier": "malum:arcane_spirit",
+        "count": 1
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "malum:cursed_sap"
+    }
+  ],
+  "processing_hours": 2,
+  "rank": 0,
+  "required_upgrades": []
+}

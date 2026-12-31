@@ -1,0 +1,11 @@
+{
+	"replace": true,
+	"order": 0,
+	"enabled": true,
+	"origins": [
+	"witching_hour:witch"
+	],
+	"allow_random": false,
+	"allow_random_unchoosable": false,
+	"hidden": false
+}

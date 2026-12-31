@@ -1,0 +1,23 @@
+{
+  "name": "Picture Mode",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kFU5UCQz",
+      "slug": "picture-mode",
+      "versionId": "qYK3Z6z3",
+      "versionNumber": "1.1.9+1.21.1-neoforge",
+      "filename": "picturemode-neoforge-1.1.9+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kFU5UCQz/versions/qYK3Z6z3/picturemode-neoforge-1.1.9%2B1.21.1.jar",
+      "sha1": "79f6622967400de2149e3dcd062256d602fe1010",
+      "sha512": "1d239351e6022422df2110b958e11adfcb15bfedd63abe66022a901784035431f5524371c9c07fdbbfa659b2e40570e1d8599235ae659812cec3c9c033d26292",
+      "fileSize": 385077
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

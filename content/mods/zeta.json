@@ -1,0 +1,25 @@
+{
+  "name": "Zeta",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "MVARlG2f",
+      "slug": "zeta",
+      "versionId": "K1ud4eOu",
+      "versionNumber": "1.1-41",
+      "filename": "Zeta-1.1-41.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+      "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212",
+      "sha512": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b",
+      "fileSize": 763764
+    }
+  },
+  "dependents": [
+    "E8lQp4Sv"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

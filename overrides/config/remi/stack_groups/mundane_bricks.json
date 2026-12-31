@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:mundane_bricks",
+	"type": "remi:group",
+	"contents": ["cluttered:antique_bricks", "cluttered:antique_bricks_border", "minecraft:bricks", "minecraft:brick_stairs", "minecraft:brick_slab", "minecraft:brick_wall", "nomansland:coarse_bricks", "nomansland:coarse_brick_stairs", "nomansland:coarse_brick_slab", "nomansland:coarse_brick_wall", "nomansland:mossy_coarse_bricks", "nomansland:mossy_coarse_brick_stairs", "nomansland:mossy_coarse_brick_slab", "nomansland:mossy_coarse_brick_wall", "nomansland:silt_bricks", "nomansland:silt_brick_stairs", "nomansland:silt_brick_slab"]
+}

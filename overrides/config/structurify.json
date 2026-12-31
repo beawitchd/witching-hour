@@ -1,0 +1,235 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-22_22-36-09",
+  "general": {
+    "prevent_structure_overlap": true,
+    "overlap_padding": 1
+  },
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "minecraft:abandoned_camp_bamboo_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_birch_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_cherry_grove",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_dappled_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_flower_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_meadow",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_birch_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_pine_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_pale_garden",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_savanna",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_snowy_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_sparse_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_swamp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_windswept_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_wooded_badlands",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:desert_pyramid",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:end_city",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:fortress",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:igloo",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:jungle_pyramid",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:mansion",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:monument",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:pillager_outpost",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_mountain",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_ocean",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_swamp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:stronghold",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:swamp_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:trail_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "companions:companions_babayaga",
+      "is_disabled": true
+    },
+    {
+      "name": "companions:companions_factory",
+      "is_disabled": true
+    },
+    {
+      "name": "companions:companions_monkey_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "companions:companions_teddytower",
+      "is_disabled": true
+    },
+    {
+      "name": "companions:companions_tent",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "minecraft:abandoned_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:desert_pyramids",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:igloos",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:jungle_temples",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:nether_complexes",
+      "spacing": 10,
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:nether_fossils",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ocean_monuments",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:pillager_outposts",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portals",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:strongholds",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:swamp_huts",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:trail_ruins",
+      "is_disabled": true
+    }
+  ],
+  "structure_template_pools": []
+}

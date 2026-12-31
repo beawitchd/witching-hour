@@ -1,0 +1,11 @@
+{
+  "format": "png",
+  "format_settings": {
+    "jpg": {}
+  },
+  "screenshot_settings": {
+    "res_multiplier": 1.25,
+    "frame_delay": 4
+  },
+  "preserve_settings": true
+}

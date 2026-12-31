@@ -1,0 +1,23 @@
+{
+  "name": "Hatson's Pigeons",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "m7mtARQr",
+      "slug": "hatsons-pigeons",
+      "versionId": "HXjO4Ijz",
+      "versionNumber": "2.0",
+      "filename": "Hatson's Pigeons v2.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/m7mtARQr/versions/HXjO4Ijz/Hatson%27s%20Pigeons%20v2.zip",
+      "sha1": "1f8ceb260ab8a9e333fe348605a6455d02223cc7",
+      "sha512": "f87904205529810ba3ed3d205c2695b2212f61ce40f5b95732406c35b24ede08bc8fd516e21164a718cdc252e4c4af13fd5ef09f6aaca2fdea6eed433d68e300",
+      "fileSize": 41334
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

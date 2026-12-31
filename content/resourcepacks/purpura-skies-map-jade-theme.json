@@ -1,0 +1,23 @@
+{
+  "name": "Purpura Skies: Map Jade Theme",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "URWYdHNl",
+      "slug": "purpura-skies-map-jade-theme",
+      "versionId": "ffOSAzyV",
+      "versionNumber": "1.0.0",
+      "filename": "PS Shielded - Jade Theme 1.0.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/URWYdHNl/versions/ffOSAzyV/PS%20Shielded%20-%20Jade%20Theme%201.0.0.zip",
+      "sha1": "287d74e366769d9fae7c1f52e21b3f5531d7b3e9",
+      "sha512": "e736f7780f392e26bb86d25cfdfe990839a5d446075e728e476c7eb457b2052b47cbd74b71c669cc576af5bc912fae9628152ad5c51f6ff46c2baa64df214f39",
+      "fileSize": 357156
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

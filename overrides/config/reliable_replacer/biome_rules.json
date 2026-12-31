@@ -1,0 +1,52 @@
+[
+{
+  "inputs": ["minecraft:stone"],
+  "output": "cluttered:raw_chalcedony",
+  "biomes": ["minecraft:river", "nomansland:blackwater_river", "nomansland:lush_river"]
+},
+{
+  "inputs": ["minecraft:stone"],
+  "output": "cluttered:deep_raw_chalcedony",
+  "biomes": ["minecraft:frozen_river"]
+},
+{
+  "inputs": ["minecraft:stone"],
+  "output": "cluttered:raw_marble",
+  "biomes": ["nomansland:desert_river"]
+},
+{
+  "inputs": ["minecraft:tuff"],
+  "output": "minecraft:blackstone",
+  "biomes": ["darkerdepths:molten_cavern"]
+},
+{
+  "inputs": ["minecraft:tuff"],
+  "output": "minecraft:blackstone",
+  "biomes": ["darkerdepths:molten_cavern"]
+},
+{
+  "inputs": ["subterrous:dacite"],
+  "output": "minecraft:obsidian",
+  "biomes": ["darkerdepths:molten_cavern"]
+},
+{
+  "inputs": ["minecraft:tuff"],
+  "output": "minecraft:cinnabar",
+  "biomes": ["subterrous:redstone_caves"]
+},
+{
+  "inputs": ["subterrous:dacite"],
+  "output": "minecraft:cinnabar",
+  "biomes": ["subterrous:redstone_caves"]
+},
+{
+  "inputs": ["minecraft:stone"],
+  "output": "subterrous:light_gray_marlstone",
+  "biomes": ["minecraft:pale_garden"]
+},
+{
+  "inputs": ["spicedcider:thermal_calcite"],
+  "output": "minecraft:calcite",
+  "biomes": ["minecraft:sulfur_caves"]
+}
+]

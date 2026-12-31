@@ -1,0 +1,17 @@
+[
+{
+  "inputs": ["minecraft:oak_planks"],
+  "output": "subterrous:rootwood_planks",
+  "structures": ["minecraft:mineshaft"]
+},
+{
+  "inputs": ["minecraft:oak_log"],
+  "output": "subterrous:rootwood_log",
+  "structures": ["minecraft:mineshaft"]
+},
+{
+  "inputs": ["minecraft:oak_fence"],
+  "output": "subterrous:rootwood_fence",
+  "structures": ["minecraft:mineshaft"]
+}
+]

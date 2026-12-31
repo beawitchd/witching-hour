@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:cobblestone",
+	"type": "remi:group",
+	"contents": ["minecraft:cobblestone", "minecraft:cobblestone_stairs", "minecraft:cobblestone_slab", "minecraft:cobblestone_wall", "nomansland:cobblestone_bricks", "nomansland:cobblestone_brick_stairs", "nomansland:cobblestone_brick_slab", "nomansland:cobblestone_brick_wall", "nomansland:cracked_cobblestone_bricks", "minecraft:mossy_cobblestone", "minecraft:mossy_cobblestone_stairs", "minecraft:mossy_cobblestone_slab", "minecraft:mossy_cobblestone_wall", "nomansland:mossy_cobblestone_brick_wall", "nomansland:mossy_cobblestone_brick_slab", "nomansland:mossy_cobblestone_brick_stairs", "nomansland:mossy_cobblestone_bricks", "minecraft:infested_cobblestone"]
+}

@@ -1,0 +1,17 @@
+{
+"item.hexerei.willow_broom": "Maiden's Broom",
+"item.hexerei.witch_hazel_broom": "Mother's Broom",
+"item.hexerei.mahogany_broom": "Crone's Broom",
+"block.hexerei.infused_fabric_carpet" : "Woven Wool Carpet",
+  "block.hexerei.waxed_infused_fabric_carpet" : "Woven Wool Carpet (Waxed)",
+  "block.hexerei.infused_fabric_block" : "Woven Wool",
+  "block.hexerei.waxed_infused_fabric_block" : "Woven Wool (Waxed)",
+
+  "block.hexerei.infused_fabric_carpet_ornate" : "Ornate Woven Wool Carpet",
+  "block.hexerei.waxed_infused_fabric_carpet_ornate" : "Ornate Woven Wool Carpet (Waxed)",
+  "block.hexerei.infused_fabric_block_ornate" : "Ornate Woven Wool",
+  "block.hexerei.waxed_infused_fabric_block_ornate" : "Ornate Woven Wool (Waxed)",
+"item.hexerei.cloth": "[REMOVED]",
+"block.hexerei.willow_woodcutter": "Woodcutter"
+
+}

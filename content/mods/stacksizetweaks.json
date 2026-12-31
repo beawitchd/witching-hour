@@ -1,0 +1,23 @@
+{
+  "name": "Stack Size Tweaks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NCBCzeM7",
+      "slug": "stacksizetweaks",
+      "versionId": "dnT3Gnyj",
+      "versionNumber": "0.3.4+1.21",
+      "filename": "stacksizetweaks-neoforge-0.3.4+1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NCBCzeM7/versions/dnT3Gnyj/stacksizetweaks-neoforge-0.3.4%2B1.21.jar",
+      "sha1": "a68ef4073d03f870a969dfbe03e04b2a80d24861",
+      "sha512": "9d574a78288a6fd54b561e1c4c2f2205bcec366a60be3c89ff95977f6a6a9553dc3a121abd8d1e69c355fdf60a0a9da773286836701950d8ea1f10687f9b0e67",
+      "fileSize": 45010
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

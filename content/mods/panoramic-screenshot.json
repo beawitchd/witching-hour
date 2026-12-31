@@ -1,0 +1,23 @@
+{
+  "name": "Power Screenshot",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hmJnmIp3",
+      "slug": "panoramic-screenshot",
+      "versionId": "pnYFkkbB",
+      "versionNumber": "1.0.2",
+      "filename": "PowerScreenshot-Minecraft1.21.1-NeoForge-1.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hmJnmIp3/versions/pnYFkkbB/PowerScreenshot-Minecraft1.21.1-NeoForge-1.0.2.jar",
+      "sha1": "2d49297f7ac4290160b290b6da49d41f9bb554a1",
+      "sha512": "eae1213ce29f7212646d4cbdb2c0f8aff270bc2fbd043ba9241c6949fa299e30a3725e3b589d801bf73d211294f2a01eb0db6d954def5def3f61d328264a09d1",
+      "fileSize": 51270
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

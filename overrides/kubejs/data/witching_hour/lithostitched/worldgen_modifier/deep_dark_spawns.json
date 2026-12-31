@@ -1,0 +1,17 @@
+{
+  "type": "lithostitched:add_biome_spawns",
+  "biomes": "minecraft:deep_dark",
+  "spawners": [
+  {
+    "type": "creaturefeature:nothing",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  },
+  {
+    "type": "creaturefeature:friend",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 1
+  }]
+}

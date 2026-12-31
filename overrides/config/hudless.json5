@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "hideSpeed": 0.2,
+    "hideFadeSpeed": 0.05,
+    "maxY": 0,
+    "minY": -50,
+    "enableMod": true,
+    "enableFading": true,
+    "visibleTicks": 100
+  },
+  "huds": {
+    "hideSubtitles": false,
+    "hideStatusBar": false,
+    "hideProgressBar": false,
+    "hideBossBar": false,
+    "hideChat": false,
+    "hideCrosshair": true,
+    "hideHotbar": false,
+    "hideEffects": false,
+    "hideScoreboard": false
+  },
+  "triggers": {
+    "triggerAirBubbles": false,
+    "triggerEffects": false,
+    "triggerMountHealth": false,
+    "triggerExperience": false,
+    "triggerHotbar": false,
+    "triggerHealth": false,
+    "triggerHunger": false,
+    "triggerArmor": false
+  }
+}

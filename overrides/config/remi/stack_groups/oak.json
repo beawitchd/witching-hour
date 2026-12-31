@@ -1,0 +1,7 @@
+{
+	"id": "witching_hour:oak",
+	"type": "remi:regex",
+	"regex": "^((?!.*(dark|pale).*).).*oak.*$",
+	"contents": ["minecraft:bookshelf"],
+	"exclusions": ["envelope:oak_pigeonhole", "malum:soul_hunter_cloak", "malum:rune_of_oaken_might"]
+}

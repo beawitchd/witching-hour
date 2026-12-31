@@ -1,0 +1,13 @@
+[
+{
+"action": "remove_recipe",
+"id": [
+"malum:spirit_infusion/soul_hunter_boots",
+"malum:spirit_infusion/soul_hunter_cloak",
+"malum:spirit_infusion/soul_hunter_leggings",
+"malum:spirit_infusion/soul_hunter_robe",
+"malum:spirit_infusion/soulwoven_silk",
+"malum:spirit_infusion/hex_ash"
+]
+}
+]

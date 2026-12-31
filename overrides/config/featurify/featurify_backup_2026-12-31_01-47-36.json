@@ -1,0 +1,143 @@
+{
+  "config_version": "2.0.17",
+  "config_datetime": "2026-12-31_01-32-13",
+  "global": {
+    "disable_all_placed_features": false
+  },
+  "placed_features": [
+    {
+      "name": "minecraft:basalt_pillar",
+      "is_disabled": false,
+      "whitelisted_biomes": [
+        "minecraft:desert"
+      ]
+    },
+    {
+      "name": "minecraft:glowstone",
+      "is_disabled": false,
+      "whitelisted_biomes": [
+        "darkerdepths:sandy_catacombs",
+        "darkerdepths:molten_cavern"
+      ]
+    },
+    {
+      "name": "minecraft:glowstone_extra",
+      "is_disabled": false,
+      "whitelisted_biomes": [
+        "darkerdepths:sandy_catacombs",
+        "darkerdepths:molten_cavern"
+      ]
+    },
+    {
+      "name": "minecraft:ore_ancient_debris_large",
+      "is_disabled": false,
+      "whitelisted_biomes": [
+        "darkerdepths:molten_cavern"
+      ]
+    },
+    {
+      "name": "malum:blazing_quartz_ore",
+      "is_disabled": false,
+      "whitelisted_biomes": [
+        "darkerdepths:molten_cavern"
+      ]
+    },
+    {
+      "name": "nomansland:underground/nether_quartzite_geode",
+      "is_disabled": true
+    },
+    {
+      "name": "nomansland:underground/quartzite_geode",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:abyss_tubeworms",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:achromarine_brambles",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:achromarine_reef",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:algae_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:algal_floor",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:banana_trees_common",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:banana_trees_rare",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:banana_trees_uncommon",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:cacao_trees",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:chromarine_brambles",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:chromarine_reef",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:delta_smoldering_basalt",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:hydrothermal_vent",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:ore_wormy_dirt",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:pale_bushes",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:pale_pumpkin_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:pale_roses",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:pear_trees",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:placed_sticks",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:prismarine_spikes",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:seep_achromarine",
+      "is_disabled": true
+    },
+    {
+      "name": "spicedcider:seep_chromarine",
+      "is_disabled": true
+    }
+  ],
+  "biomes": []
+}

@@ -1,0 +1,24 @@
+{
+  "type": "lithostitched:ore",
+  "config": {
+    "size": 8,
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:deepslate",
+            "minecraft:blackstone",
+            "darkerdepths:darkslate"
+          ]
+        },
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "malum:blazing_quartz_ore"
+          }
+        }
+      }
+    ]
+  }
+}

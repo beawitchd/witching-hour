@@ -1,0 +1,23 @@
+{
+  "name": "Better Biome Blend",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Rs6c7WyL",
+      "slug": "better-biome-blend",
+      "versionId": "QYOBJs3e",
+      "versionNumber": "1.21.1-1.4.2-neoforge",
+      "filename": "betterbiomeblend-neoforge-1.21.1-1.4.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/QYOBJs3e/betterbiomeblend-neoforge-1.21.1-1.4.2.jar",
+      "sha1": "52fd43e1ad43f146d015d98e3a44578e80534f13",
+      "sha512": "7170dfe242edc486415b6a098f1370ddf2d3afd510948894544332a0c8f632ecf6bc3c5f198433946b60bfc6afe7bd914123b7ad6ac567160885347a96d0e5ed",
+      "fileSize": 241887
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

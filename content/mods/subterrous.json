@@ -1,0 +1,23 @@
+{
+  "name": "Subterrous",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ljHsmMQM",
+      "slug": "subterrous",
+      "versionId": "DvDjpfF4",
+      "versionNumber": "1.0.1",
+      "filename": "subterrous-neoforge-1.21.1-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ljHsmMQM/versions/DvDjpfF4/subterrous-neoforge-1.21.1-1.0.1.jar",
+      "sha1": "fc5119d08e0a799471d2d7941d69762398f555d4",
+      "sha512": "af6977360d55ba084d336a69684e639c7e6bf3601458c38fe5b721d56be472edea6aa5a3fbab6143da80a37aaaae9ffb5c45f7a84da63964bbc4c162aa51e51c",
+      "fileSize": 74082325
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

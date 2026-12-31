@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:stone",
+	"type": "remi:group",
+	"contents": ["minecraft:stone", "minecraft:stone_stairs", "minecraft:stone_slab", "minecraft:stone_pressure_plate", "minecraft:stone_button", "nomansland:polished_stone", "nomansland:polished_stone_stairs", "nomansland:polished_stone_slab", "minecraft:smooth_stone", "minecraft:smooth_stone_slab", "minecraft:stone_bricks", "nomansland:faded_stone_bricks", "minecraft:cracked_stone_bricks", "minecraft:stone_brick_stairs", "minecraft:stone_brick_slab", "minecraft:stone_brick_wall", "minecraft:chiseled_stone_bricks", "minecraft:mossy_stone_bricks", "minecraft:mossy_stone_brick_stairs", "minecraft:mossy_stone_brick_slab", "minecraft:mossy_stone_brick_wall"]
+}

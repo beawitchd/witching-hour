@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:enchanted_poplar",
+	"type": "remi:regex",
+	"regex": "cluttered.*poplar.*"
+}

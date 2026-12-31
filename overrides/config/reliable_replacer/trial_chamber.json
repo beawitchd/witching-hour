@@ -1,0 +1,92 @@
+[
+{
+	"inputs": ["minecraft:waxed_copper_block"],
+	"output": "cluttered:chalcedony_tiles",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:copper_block"],
+	"output": "cluttered:chalcedony_tiles",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:tuff_bricks"],
+	"output": "cluttered:chalcedony_bricks",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:chiseled_tuff_bricks"],
+	"output": "cluttered:chalcedony_helix",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:chiseled_tuff"],
+	"output": "cluttered:chalcedony_acanthus",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:polished_tuff"],
+	"output": "cluttered:chalcedony_polished",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:polished_tuff_slab"],
+	"output": "cluttered:chalcedony_slab",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_chiseled_copper"],
+	"output": "cluttered:chalcedony_chiseled_block",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_cut_copper"],
+	"output": "cluttered:chalcedony_bricks",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_cut_copper_slab"],
+	"output": "cluttered:chalcedony_brick_slab",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_cut_copper_stairs"],
+	"output": "cluttered:chalcedony_brick_stairs",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_copper_grate"],
+	"output": "malum:arcane_spirited_glass",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_oxidized_copper_grate"],
+	"output": "malum:arcane_spirited_glass",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_oxidized_copper"],
+	"output": "darkerdepths:polished_grimestone",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_oxidized_cut_copper"],
+	"output": "darkerdepths:grimestone_bricks",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:oxidized_cut_copper"],
+	"output": "darkerdepths:grimestone_bricks",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_oxidized_chiseled_copper"],
+	"output": "darkerdepths:chiseled_grimestone_bricks",
+	"structures": ["minecraft:trial_chambers"]
+},
+{
+	"inputs": ["minecraft:waxed_oxidized_cut_copper_stairs"],
+	"output": "darkerdepths:grimestone_bricks_stairs",
+	"structures": ["minecraft:trial_chambers"]
+}
+]

@@ -1,0 +1,23 @@
+{
+  "name": "Witch's Chunky Dirt",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3XVnGTj7",
+      "slug": "witchs-chunky-dirt",
+      "versionId": "AFdQarLq",
+      "versionNumber": "v1",
+      "filename": "Witch's Chunky Dirt.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/3XVnGTj7/versions/AFdQarLq/Witch%27s%20Chunky%20Dirt.zip",
+      "sha1": "2ec4ddc106ec6b665ceb55045815fdc0955bfd1d",
+      "sha512": "a41c459c20675d68b82d9b41914890a5630a341e4b5a48b2ddc48f8adb6cf154f8b4b5dc5246a9d219eaecb01282c5147bc09112ef705dc4a52badd4a9eac5c3",
+      "fileSize": 36021
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

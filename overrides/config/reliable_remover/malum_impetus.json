@@ -1,0 +1,6 @@
+[
+{
+  "action": "remove",
+  "items": ["malum:cobalt_impetus", "malum:fractured_cobalt_impetus", "malum:cobalt_node", "malum:uranium_node", "malum:fractured_uranium_impetus", "malum:uranium_impetus", "malum:lead_node", "malum:fractured_lead_impetus", "malum:lead_impetus", "malum:osmium_node", "malum:fractured_osmium_impetus", "malum:osmium_impetus", "malum:zinc_node", "malum:fractured_zinc_impetus", "malum:zinc_impetus", "malum:tin_node", "malum:fractured_tin_impetus", "malum:tin_impetus", "malum:silver_impetus", "malum:fractured_silver_impetus", "malum:silver_node", "malum:nickel_node", "malum:fractured_nickel_impetus", "malum:nickel_impetus", "malum:aluminum_node", "malum:fractured_aluminum_impetus", "malum:aluminum_impetus"]
+  }
+]

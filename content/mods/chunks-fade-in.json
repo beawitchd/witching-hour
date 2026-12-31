@@ -1,0 +1,23 @@
+{
+  "name": "Chunks fade in",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "JaNmzvA8",
+      "slug": "chunks-fade-in",
+      "versionId": "QEJbupfX",
+      "versionNumber": "v3.0.30-1.21-neoforge",
+      "filename": "chunksfadein-neoforge-3.0.30-1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/JaNmzvA8/versions/QEJbupfX/chunksfadein-neoforge-3.0.30-1.21.jar",
+      "sha1": "630cdc11f649cfecf50acff5a5affc23414a3015",
+      "sha512": "9a53c960fa93b454f32b89de9e396b87f52a944b06856936dec8301a68465791f9c6f61c1e18eef943afcb3824c508b52d3775b982b8676514c145b4ae9f5d02",
+      "fileSize": 676823
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

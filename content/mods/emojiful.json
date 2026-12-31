@@ -1,0 +1,23 @@
+{
+  "name": "Emojiful",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "72GXx2MO",
+      "slug": "emojiful",
+      "versionId": "EnJAz76p",
+      "versionNumber": "1.21-5.2.5a",
+      "filename": "Emojiful-Neoforge-1.21-5.2.5-all.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/72GXx2MO/versions/EnJAz76p/Emojiful-Neoforge-1.21-5.2.5-all.jar",
+      "sha1": "e56a86ad3d8db0d4616490906e71ffba8dec49b6",
+      "sha512": "d26cd90719c56cccc7a9a5c21be5250f9327feb2c7c0355d223fa12944fb75df38efc3f541f6e81d5ee64cd62884b97bcbb055871a8efadb905716fb5700c493",
+      "fileSize": 261237
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

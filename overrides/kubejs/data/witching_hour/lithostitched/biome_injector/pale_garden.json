@@ -1,0 +1,11 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "minecraft:dark_forest",
+  "replacement": "minecraft:pale_garden",
+  "parameters": {
+    "erosion": {
+      "max_inclusive": -0.3
+    }
+  }
+}

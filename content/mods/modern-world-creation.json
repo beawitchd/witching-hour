@@ -1,0 +1,23 @@
+{
+  "name": "Modern World Creation",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xHskr2cS",
+      "slug": "modern-world-creation",
+      "versionId": "Vl334yh6",
+      "versionNumber": "2.0.1-1.21.1-neoforge",
+      "filename": "modernworldcreation_neoforge_2.0.1_MC_1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xHskr2cS/versions/Vl334yh6/modernworldcreation_neoforge_2.0.1_MC_1.21.1.jar",
+      "sha1": "169c22905fe7568aae14e285fac1173383dcd1ff",
+      "sha512": "749d74b13816c80fdff32ccd397003f5878e0a6de55a90d1bdd7558d8ff1c11515bee95563c9a405e24da2fc9c2ec4087146cb4e006e4c67f4d5c745316195c8",
+      "fileSize": 498164
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

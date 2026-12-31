@@ -1,0 +1,11 @@
+{
+	"name": "Witch",
+	"description": ":3",
+	"icon": "malum:refined_soulstone",
+	"impact": "none",
+	"order": 0,
+	"loading_priority": 0,
+	"powers": [
+	"witching_hour:witchkit"
+	]
+}

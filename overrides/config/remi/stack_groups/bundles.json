@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:bundles",
+	"type": "remi:regex",
+	"regex": ".*bundle.*"
+}

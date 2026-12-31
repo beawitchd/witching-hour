@@ -1,0 +1,14 @@
+{
+	"item.minecraft.leather_boots": "Cloth Boots",
+	"item.minecraft.leather_helmet": "Cloth Cap",
+	"item.minecraft.leather_chestplate": "Cloth Tunic",
+	"item.minecraft.leather_leggings": "Cloth Pants",
+	"item.minecraft.lead": "Rope Tie",
+	"item.minecraft.string": "Thread",
+	"item.minecraft.leather_horse_armor": "Cloth Horse Armor",
+	"item.minecraft.gunpowder": "Blastpowder",
+	"block.minecraft.tnt": "Blastgourd",
+	"item.minecraft.experience_bottle": "Brilliant Sap",
+	"item.minecraft.tnt_minecart": "Minecart with Blastgourd",
+	"block.minecraft.loom": "Banner Loom"
+}

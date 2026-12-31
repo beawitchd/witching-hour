@@ -1,0 +1,18 @@
+{
+  "type": "manual_labour:workstone",
+  "ingredients": [
+    {
+      "item": "subterrous:redstone_crystal_block"
+    },
+    {
+      "tag": "manual_labour:hammers"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:redstone",
+	  "count": 3,
+      "chance": 1.0
+    }
+  ]
+}

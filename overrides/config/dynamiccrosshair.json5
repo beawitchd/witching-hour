@@ -1,0 +1,133 @@
+{
+	"dynamicCrosshair": true,
+	"disableDebugCrosshair": false,
+	"thirdPersonCrosshair": false,
+	"hideWithScreen": true,
+	"hideWithMap": true,
+	"fixCenteredCrosshair": false,
+	"crosshairConfig": {
+		"onBlock": false,
+		"onInteractableBlock": true,
+		"onEntity": true,
+		"holdingTool": "IfTargeting",
+		"displayCorrectTool": true,
+		"holdingMeleeWeapon": true,
+		"meleeWeaponOnEntity": false,
+		"meleeWeaponOnBreakableBlock": false,
+		"holdingRangedWeapon": "Always",
+		"holdingThrowable": "IfInteractable",
+		"holdingShield": false,
+		"holdingBlock": "IfInteractable",
+		"holdingBlockInOffhand": true,
+		"holdingUsableItem": "Disabled",
+		"forceHoldingSpyglass": false
+	},
+	"color": {
+		"overrideColor": false,
+		"customColor": -5588020,
+		"enableBlend": true
+	},
+	"dynamicCrosshairStyle": true,
+	"crosshairStyle": {
+		"regular": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"onBlock": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"onEntity": {
+			"style": "dynamiccrosshair:crosshair/custom-2",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"holdingTool": {
+			"style": "dynamiccrosshair:crosshair/dot",
+			"overrideColor": true,
+			"customColor": 11189452,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"holdingMeleeWeapon": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"holdingRangedWeapon": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": false
+		},
+		"holdingThrowable": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"holdingBlock": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": false
+		},
+		"interact": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": false
+		},
+		"useItem": {
+			"style": "dynamiccrosshair:crosshair/dot",
+			"overrideColor": true,
+			"customColor": 11189452,
+			"enableBlend": true,
+			"coalesce": true
+		},
+		"shield": {
+			"style": "dynamiccrosshair:crosshair/brackets-bottom",
+			"overrideColor": false,
+			"customColor": -5588020,
+			"enableBlend": true,
+			"coalesce": true
+		}
+	},
+	"crosshairModifiers": {
+		"modCorrectTool": {
+			"style": "dynamiccrosshair:crosshair/cross-open",
+			"overrideColor": true,
+			"customColor": -1073741825,
+			"enableBlend": false,
+			"coalesce": true
+		},
+		"modIncorrectTool": {
+			"style": "dynamiccrosshair:crosshair/cross-diagonal-small",
+			"overrideColor": true,
+			"customColor": -1006698496,
+			"enableBlend": false,
+			"coalesce": true
+		}
+	},
+	"enableTweaks": true,
+	"additionalTools": [],
+	"additionalMeleeWeapons": [],
+	"additionalRangedWeapons": [],
+	"additionalThrowables": [],
+	"additionalUsableItems": [],
+	"additionalInteractableBlocks": []
+}

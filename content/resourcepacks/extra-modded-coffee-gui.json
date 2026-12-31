@@ -1,0 +1,23 @@
+{
+  "name": "Extra Modded Coffee GUI",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "A3AZd5n3",
+      "slug": "extra-modded-coffee-gui",
+      "versionId": "l1IFIL0s",
+      "versionNumber": "1.1.1",
+      "filename": "ExtraModdedCoffeeGUI.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/A3AZd5n3/versions/l1IFIL0s/ExtraModdedCoffeeGUI.zip",
+      "sha1": "41fe7bb1c9739f40fdc3834a816bf2ae5f496696",
+      "sha512": "5ee256c67380b5e8a870e71d2d9e2930fc2f241e01b606f4a8b892a936d7836f3f72b45027104b07eaad975d9a349a2c6e407ce84e99ae0131215a1ec6cd9b71",
+      "fileSize": 86881
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

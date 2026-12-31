@@ -1,0 +1,23 @@
+{
+  "name": "Refield",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "nnkqwYKH",
+      "slug": "refield",
+      "versionId": "7QfpwweY",
+      "versionNumber": "1.1.2-1.21.1-neoforge",
+      "filename": "field-neoforge-1.21.1-1.1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nnkqwYKH/versions/7QfpwweY/field-neoforge-1.21.1-1.1.2.jar",
+      "sha1": "73fb9e43199437c1ebe23a7cb8b23c05d6c628c4",
+      "sha512": "089d02813ac5c418523f5349bc11569cf96252f20fe81d5ebd96a6fd9fd130f7d8981548858a184e2a49e8cdf028c57a86ecbac22ef80458e1ceb0531f7098c6",
+      "fileSize": 453964
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

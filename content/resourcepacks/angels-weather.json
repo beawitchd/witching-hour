@@ -1,0 +1,23 @@
+{
+  "name": "Angel's Weather",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pQrAkcwB",
+      "slug": "angels-weather",
+      "versionId": "e2W0UpJ1",
+      "versionNumber": "1.9.3d",
+      "filename": "Angel's Weather 1.9.3d.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/pQrAkcwB/versions/e2W0UpJ1/Angel%27s%20Weather%201.9.3d.zip",
+      "sha1": "20420b656c2bb81af78f593b184e1c30c229c450",
+      "sha512": "d3abd48cf18f423a02b53ef959b13b809bf858aab154b7d9398f29f2d3f92aaae32524f1d5d0a4c506e33301f53c71ba61ae121abf4c094318a27720e585d1d7",
+      "fileSize": 33830948
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

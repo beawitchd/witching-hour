@@ -1,0 +1,23 @@
+{
+  "name": "Worldgen Patches",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "MvC0OwYb",
+      "slug": "worldgen-patches",
+      "versionId": "3wRe4QhR",
+      "versionNumber": "1.1.0",
+      "filename": "worldgen-patches-1.1.0-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MvC0OwYb/versions/3wRe4QhR/worldgen-patches-1.1.0-neoforge-1.21.1.jar",
+      "sha1": "4c5da70dc4aa699f453a771e3118fa04bde8b628",
+      "sha512": "bc336985b4e12447778e2ae0f8543b9dfa3b10da3879d4c7c43397e99aade4a5bd175792731c12c99f61faf6897894eaaea6768f96068c8dd45bf98a4d43396f",
+      "fileSize": 9337
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

@@ -1,0 +1,56 @@
+{
+  "type": "artisan_machines:oil_maker",
+  "chanced_results": [
+    {
+      "chance": 0.5,
+      "stacks": {
+        "identifier": "knightlib:great_essence",
+        "count": 3
+      },
+      "stop_on_success": true
+    },
+    {
+      "chance": 0.5,
+      "stacks": [
+        {
+          "identifier": "knightlib:great_essence",
+          "count": 2
+        },
+        {
+          "identifier": "knightlib:small_essence",
+          "count": 3
+        }
+      ],
+      "stop_on_success": true
+    },
+    {
+      "chance": 0.75,
+      "stacks": {
+        "identifier": "knightlib:small_essence",
+        "count": 3
+      },
+      "stop_on_success": true
+    },
+    {
+      "chance": 1,
+      "stacks": {
+        "identifier": "knightlib:small_essence",
+        "count": 2
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "malum:refined_brilliance"
+    },
+    {
+      "item": "malum:refined_brilliance"
+    },
+    {
+      "item": "malum:refined_brilliance"
+    }
+  ],
+  "processing_hours": 2,
+  "rank": 0,
+  "required_upgrades": []
+}

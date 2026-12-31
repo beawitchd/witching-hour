@@ -1,0 +1,23 @@
+{
+  "name": "SelectiveBounds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "rnTvRqwF",
+      "slug": "selectivebounds",
+      "versionId": "O38x2UUl",
+      "versionNumber": "0.0.5+1.21.1",
+      "filename": "selectivebounds-neoforge-1.21.1-0.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/rnTvRqwF/versions/O38x2UUl/selectivebounds-neoforge-1.21.1-0.0.5.jar",
+      "sha1": "caa0331d4ab8ebe13118a75e4315961090d03735",
+      "sha512": "010f575e75727751e198c57bed8f3673c5620e6e69020d66b31a5354ebb700137642607ba4802fcf1a21f1975b84dad265ad2cb91d0184444f2540d9d8af1e65",
+      "fileSize": 189139
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

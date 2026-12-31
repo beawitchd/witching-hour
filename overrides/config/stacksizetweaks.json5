@@ -1,0 +1,23 @@
+{
+	amountTooltip: true,
+	// Font options: "Vanilla", "Small", "Tiny"
+	customFont: "Vanilla",
+	shortenItemAmounts: true,
+	vanillaComparatorAmounts: false,
+	itemStackLimit: 222,
+	blockStackLimit: 222,
+	foodStackLimit: 28,
+	lowStackLimit: 28,
+	stewStackLimit: 13,
+	potionStackLimit: 13,
+	bucketStackLimit: 28,
+	playableStackLimit: 28,
+	vehicleStackLimit: 16,
+	bedStackLimit: 222,
+	bannerPatternStackLimit: 28,
+	enchantedBookStackLimit: 13,
+	nonStackableStackLimit: 1,
+	overrides: [
+		"minecraft:example_item=64"
+	]
+}

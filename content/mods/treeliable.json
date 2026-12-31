@@ -1,0 +1,23 @@
+{
+  "name": "Treeliable",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FllppLY0",
+      "slug": "treeliable",
+      "versionId": "aBLspZW5",
+      "versionNumber": "1.4.3-1.21.1-neoforge",
+      "filename": "treeliable-neoforge-1.21.1-1.4.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FllppLY0/versions/aBLspZW5/treeliable-neoforge-1.21.1-1.4.3.jar",
+      "sha1": "fc731cd03fe09d35c1762ef84aa3f2e2306a16ea",
+      "sha512": "36f11b58ecb093803dcf7bffadf4dc6c49b49f1986988a67438fa240faa60ed57857aaf9a565d681003a61459500d118d4623098d0a717481d90c09d8e4e4704",
+      "fileSize": 220606
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

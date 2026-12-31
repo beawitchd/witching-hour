@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Name Tags",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xvUE2Syx",
+      "slug": "reliable-name-tags",
+      "versionId": "zzR2QCLa",
+      "versionNumber": "2.1.1+1.21.1-neoforge",
+      "filename": "reliablenametags-2.1.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xvUE2Syx/versions/zzR2QCLa/reliablenametags-2.1.1%2B1.21.1-neoforge.jar",
+      "sha1": "70d55807bd3d281d4097f38ba00bc47d1b4e60ac",
+      "sha512": "3201f4ec560981a8af1fbab123910f463d5ce3895a616d842e4a2c91a973432691af8c027696182aa9cb865f2734d84dcabaf0586866ed37c945da10870b47f3",
+      "fileSize": 417196
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

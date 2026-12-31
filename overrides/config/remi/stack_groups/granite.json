@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:granite",
+	"type": "remi:group",
+	"contents": ["minecraft:granite", "minecraft:granite_stairs", "minecraft:granite_slab", "minecraft:granite_wall", "minecraft:polished_granite", "minecraft:polished_granite_stairs", "minecraft:polished_granite_slab"]
+}

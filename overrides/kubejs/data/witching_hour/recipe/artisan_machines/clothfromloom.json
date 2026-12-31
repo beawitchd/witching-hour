@@ -1,0 +1,29 @@
+{
+  "type": "artisan_machines:loom",
+  "chanced_results": [
+    {
+      "chance": 1,
+      "stacks": {
+        "identifier": "nomansland:bandage",
+        "count": 2
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "processing_hours": 1,
+  "rank": 0,
+  "required_upgrades": []
+}

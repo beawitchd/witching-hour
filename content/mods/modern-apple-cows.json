@@ -1,0 +1,23 @@
+{
+  "name": "Modern Apple Cows",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "h3VCF7si",
+      "slug": "modern-apple-cows",
+      "versionId": "AkMWyskW",
+      "versionNumber": "1.0.1+1.21.1-neoforge",
+      "filename": "apple_cows-1.0.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/h3VCF7si/versions/AkMWyskW/apple_cows-1.0.1%2B1.21.1-neoforge.jar",
+      "sha1": "d8f93212fc26857cd61b598bc042a631c71fb503",
+      "sha512": "c82851e083b5fd60b6be2eb2d605e92917c0e92dcd4abef9cae791f9318e8fec99aea6e296428ded57fb3d71c805fa9c6b607b6a88be7d2bf3ee77efd945f525",
+      "fileSize": 422015
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

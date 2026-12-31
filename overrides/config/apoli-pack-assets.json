@@ -1,0 +1,7 @@
+{
+  "data_pack_textures": true,
+  "data_pack_assets": true,
+  "data_pack_assets_max_total_mb": 64,
+  "data_pack_assets_max_file_mb": 16,
+  "data_pack_assets_max_files": 4096
+}

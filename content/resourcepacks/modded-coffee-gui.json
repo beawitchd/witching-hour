@@ -1,0 +1,23 @@
+{
+  "name": "Modded Coffee GUI",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "k5mtpS2g",
+      "slug": "modded-coffee-gui",
+      "versionId": "C1QZO1sj",
+      "versionNumber": "1.17.0",
+      "filename": "ModdedCoffeeGUI_Release_v1.17.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/k5mtpS2g/versions/C1QZO1sj/ModdedCoffeeGUI_Release_v1.17.0.zip",
+      "sha1": "2fe277e5491cd66e0617f64387fa96f2547e3865",
+      "sha512": "f7b2f103d47194e15fd9c2cca9bccb6364d28e45d08940b7dc78bc62f07467a662e0fc3225fe101852d9785a7f3dce7604c8c6d6771e955f280def5554ed47e3",
+      "fileSize": 1978621
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

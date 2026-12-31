@@ -1,0 +1,11 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": [
+    "darkerdepths:molten_cavern"
+  ],
+  "features": [
+    "witching_hour:blazing_quartz",
+    "witching_hour:ancient_debris"
+  ],
+  "step": "underground_ores"
+}

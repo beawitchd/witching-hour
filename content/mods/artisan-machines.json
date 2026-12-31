@@ -1,0 +1,23 @@
+{
+  "name": "Artisan Machines",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jdQphBVF",
+      "slug": "artisan-machines",
+      "versionId": "Au28zvZk",
+      "versionNumber": "1.0-NEOFORGE-1.21.1",
+      "filename": "artisan_machines-1.0-NEOFORGE-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jdQphBVF/versions/Au28zvZk/artisan_machines-1.0-NEOFORGE-1.21.1.jar",
+      "sha1": "121467b26b36439111b053fe609e5766f9564f7d",
+      "sha512": "f79c9f6f8a32c9780634631c5cf4393c368ca2642ab84beb597b0054e5409c313303290dadc5d2d38eefbc125a47f7cc743af9715f9096f9d21e12fbaa7a5ecf",
+      "fileSize": 1411321
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

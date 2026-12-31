@@ -1,0 +1,78 @@
+{
+  "replace": true,
+  "values": {
+    "malum:exposed_runewood_log": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			"count": 2,
+            "identifier": "malum:runic_sap"
+          }
+        }
+      ]
+    },
+    "malum:exposed_soulwood_log": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			"count": 2,
+            "identifier": "malum:cursed_sap"
+          }
+        }
+      ]
+    },
+    "nomansland:maple_log": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			  "count": 2,
+            "identifier": "nomansland:maple_syrup_bottle"
+          }
+        }
+      ]
+    },
+    "cluttered:fluorescent_maple_log": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			  "count": 2,
+            "identifier": "minecraft:experience_bottle"
+          }
+        }
+      ]
+    },
+    "minecraft:dark_oak_log": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			  "count": 4,
+            "identifier": "nomansland:resin"
+          }
+        }
+      ]
+    },
+    "minecraft:creaking_heart": {
+      "processing_hours": 12,
+      "result": [
+        {
+          "stacks": {
+			  "count": 4,
+            "identifier": "minecraft:resin_clump"
+          }
+        },
+        {
+          "chance": 0.75,
+          "stacks": {
+			  "count": 2,
+            "identifier": "minecraft:resin_clump"
+          }
+        }
+      ]
+    }
+}
+}

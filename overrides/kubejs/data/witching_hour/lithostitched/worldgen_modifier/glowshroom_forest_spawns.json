@@ -1,0 +1,29 @@
+{
+  "type": "lithostitched:add_biome_spawns",
+  "biomes": "darkerdepths:glowshroom_forest",
+  "spawners": [
+  {
+    "type": "creaturefeature:eeper",
+    "weight": 100,
+    "minCount": 1,
+    "maxCount": 3
+  },
+  {
+    "type": "creaturefeature:dreamweaver",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 3
+  },
+  {
+    "type": "creaturefeature:fiend",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 1
+  },
+  {
+    "type": "creaturefeature:blitz",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 3
+  } ]
+}

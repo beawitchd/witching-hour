@@ -1,0 +1,23 @@
+{
+  "name": "Better Cloud Shadows",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5YR2KX4z",
+      "slug": "better-cloud-shadows",
+      "versionId": "FCk6yImu",
+      "versionNumber": "1.4.4-1.21.1-neoforge",
+      "filename": "better_cloud_shadows-neoforge-1.21.1-1.4.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5YR2KX4z/versions/FCk6yImu/better_cloud_shadows-neoforge-1.21.1-1.4.4.jar",
+      "sha1": "6b670ce67979947c1e9f0313b2d412392b03aea5",
+      "sha512": "5056d587ddc5be4586a8380beec6e6fab1b4c0e77ffbde7f96a041ecfdf62b90a26a70d7d7680e404cc97c08b7842fa35731e4b7b721c453b822bdae1e31c858",
+      "fileSize": 137263
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

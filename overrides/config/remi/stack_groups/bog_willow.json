@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:bog_willow",
+	"type": "remi:regex",
+	"regex": "nomansland.*willow.*"
+}

@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:maple",
+	"type": "remi:regex",
+	"regex": "^nomansland.*maple_.*$"
+}

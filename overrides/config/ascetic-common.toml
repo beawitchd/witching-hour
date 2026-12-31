@@ -1,0 +1,310 @@
+[categories]
+	removals = true
+	revamps = true
+	repurposes = true
+
+[removals]
+	"Burnt Meat" = true
+	"Creative Removal" = true
+	"No Experience" = true
+	"No Moss Bone Meal Farm" = true
+	"No Nether" = true
+	"No Patrols" = true
+	"No Phantoms" = true
+	"No Structures" = false
+	"No Villagers" = false
+	"Reduced Debug Info In Survival" = true
+
+	[removals.creative_removal]
+		"Remove From Creative" = true
+		"Show On Tooltip" = false
+		#Allow other modules to use this module's functionality to hide/remove items that get cut by their changes.
+		"Allow Cross Module Signals" = true
+		#For debugging purposes or if you need the item list for integration
+		"Print Removed Items" = false
+
+	[removals.no_experience]
+		"Also Disable Lapis" = false
+		"Proactively Remove Enchants" = true
+		"Remove From Loot Tables" = true
+		#How harsh should the Proactively Remove Enchants option attempt to remove existing enchantments.
+		#Each level also does the previous levels.
+		#0: Disenchant worn items by entities.
+		#1: Prevent entities from enchanting items (eg: on spawn logic for enchanted armor)
+		#2: Prevent item stacks from enchanting entirely (use only if having issues with lv1, can cause issues with mods that may rely on enchantments being there)
+		#Allowed values: [0,2]
+		"Removal Harshness Level" = 1
+		#Items that should not have their enchantments stripped out of.
+		"Proactive Removal Blacklist" = ["quark:backpack"]
+
+	[removals.no_nether]
+		"Portal Replace Block" = "minecraft:netherrack"
+		"Replace Glowstone Drops With Glow Berries" = true
+
+	[removals.no_structures]
+		"Also Disable Wells" = true
+		"Also Disable Monster Rooms" = true
+		"Prevent Potion Dropping" = true
+		"Remove Nautilus Shell From Fishing" = true
+		"Prevent Opening Smithing Table" = false
+
+	[removals.no_villagers]
+		"Also Disable Emeralds" = true
+		"Fox Emerald Replacement" = "minecraft:diamond"
+		"Also Disable Wandering Trader" = true
+
+[revamps]
+	"Horse Simplification" = true
+	"New Hunger System" = true
+	"Walkable Paths" = true
+	"Wild Crops" = true
+	"Better Repair Materials" = true
+
+	[revamps.horse_simplification]
+		"Standardized Horse Speed" = 0.32
+		"Standardized Horse Jump Height" = 0.85
+		"Standardized Horse Health" = 20
+		"Standardized Donkey Speed" = 0.2
+		"Standardized Donkey Jump Height" = 0.6
+		"Standardized Donkey Health" = 20
+		"Standardized Mule Speed" = 0.26
+		"Standardized Mule Jump Height" = 0.72
+		"Standardized Mule Health" = 20
+
+	[revamps.new_hunger_system]
+		#How many ticks does it take for one bit of food to be consumed and turned into pending HP
+		"Food Consumption Delay" = 10
+		#How many ticks does it take for one bit of pending HP to be converted into real HP
+		"Pending Conversion Delay" = 10
+		#How many ticks should a player have to wait after getting hit before they can begin healing?
+		"Adrenaline Timer" = 100
+		#When Hunger is in effect, the Exhaustion mechanic from vanilla is restored and managed by this module. How much exhaustion is needed to drain a food bit?
+		"Hunger Drain Threshold" = 2.5
+
+	[revamps.walkable_paths]
+		#The range at which blocks horizontally adjacent to paths also become paths
+		"Buffer Zone" = 1
+		"Speed Boost" = 0.02
+		"Show On Tooltip" = true
+
+	[revamps.wild_crops]
+		"Allow Replating" = true
+
+		[revamps.wild_crops.carrot]
+			Rarity = 30
+			"Block Count Min" = 8
+			"Block Count Max" = 12
+			Spread = 4
+			"Max Height" = 150
+			"Min Height" = 50
+
+			[revamps.wild_crops.carrot.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+				[revamps.wild_crops.carrot.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				#Biome names this should spawn in. Must match both this and 'types' to spawn.
+				[revamps.wild_crops.carrot.biomes.biomes]
+					Biomes = ["minecraft:plains", "minecraft:meadow", "minecraft:sunflower_plains"]
+					"Is Blacklist" = false
+
+		[revamps.wild_crops.potato]
+			Rarity = 12
+			"Block Count Min" = 4
+			"Block Count Max" = 7
+			Spread = 2
+			"Max Height" = 150
+			"Min Height" = 80
+
+			[revamps.wild_crops.potato.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+				[revamps.wild_crops.potato.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				#Biome names this should spawn in. Must match both this and 'types' to spawn.
+				[revamps.wild_crops.potato.biomes.biomes]
+					Biomes = ["minecraft:windswept_hills", "minecraft:windswept_gravelly_hills", "minecraft:windswept_forest"]
+					"Is Blacklist" = false
+
+	[revamps.better_repair_materials]
+		#These are regular expressions that are used for item IDs to determine the cost in materials needed to make them
+		"Material Cost Regexes" = ["_sword$=2", "_axe$=3", "_hoe$=2", "_pickaxe$=3", "_shovel$=1", "_chestplate$=8", "_leggings$=7", "_helmet$=5", "_boots$=4", "_spear$=1", "_knife$=1", "^.+[:_]shears$=2"]
+		"Negate Break Chance" = true
+		"Return Excess" = true
+
+[repurposes]
+	"Amethyst Lodestone" = true
+	"Craftable Horse Armor" = true
+	"Craftable Recovery Compass" = true
+	"Craftable Saddle" = true
+	"Fishable Sherds And Trims" = true
+	"Overworld Quartz Ore" = false
+	"Prismarine Caves" = true
+	"Torch Lamps" = true
+	"Volcanic Rocks" = true
+	"Coral Reef Sponges" = true
+	"Missing Banner Pattern Recipes" = true
+	"Netherrack Bubble Column" = true
+
+	[repurposes.fishable_sherds_and_trims]
+		"Trim Weight" = 1
+		"Trim Quality" = 0
+		"Sherd Weight" = 1
+		"Sherd Quality" = 0
+		"Enable Trims" = true
+		"Enable Sherds" = false
+		#Additional trims to be made fishable. Format is namespace:id=name (eg. mymod:my_trim=my).
+		#Make a tag in /data/ascetic/worldgen/biome/fishing/trims/name.json (eg my.json) to hold the biomes for each.
+		"Extra Trims" = []
+		#Additional sherds to be made fishable. Format is namespace:id=name (eg. mymod:my_sherd=my).
+		#Make a tag in /data/ascetic/tags/worldgen/biome/fishing/sherds/name.json (eg my.json) to hold the biomes for each.
+		"Extra Sherds" = []
+
+		[repurposes.overworld_quartz_ore.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+		[repurposes.overworld_quartz_ore.ore_pocket]
+			#Allowed values: [-64,320]
+			"Min Height" = -50
+			#Allowed values: [-64,320]
+			"Max Height" = 50
+			#Allowed values: [0,)
+			"Cluster Size" = 14
+			#Can be a positive integer or a fractional value betweeen 0 and 1. If integer, it spawns that many clusters. If fractional, it has that chance to spawn a single cluster. Set exactly zero to not spawn at all.
+			#Allowed values: [0,)
+			"Cluster Count" = 16.0
+
+	[repurposes.prismarine_caves]
+		"Apply Water Breathing When Near Prismarine" = true
+		"Override Submerged Mining Speed When Near Prismarine" = true
+		"Spawn Telegraph Particles" = true
+		#The amount of dig speed to add to the player when "Override Submerged Mining Speed When Near Prismarine" is enabled and the conditions match.
+		#The vanilla value is 0.2 (20% of the normal speed), thus the defauçt 0.8 sets the value to be equal to as if the player wasn't submerged.
+		"Underwater Speed Up" = 0.8
+		"Effect Range" = 10
+		"Add Alternate Prismarine Recipes" = true
+
+		[repurposes.prismarine_caves.blocks_to_replace]
+			#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension, do "block|dimension".
+			Blocks = ["minecraft:gravel", "minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:tuff", "minecraft:deepslate", "quark:limestone", "quark:jasper", "quark:slate"]
+
+		[repurposes.prismarine_caves.clusters]
+			#Allowed values: [0,)
+			Rarity = 10
+			"Min Y Level" = 0
+			"Max Y Level" = 40
+			#Allowed values: [0,)
+			"Horizontal Size" = 40
+			#Allowed values: [0,)
+			"Vertical Size" = 20
+			#Allowed values: [0,)
+			"Horizontal Variation" = 12
+			#Allowed values: [0,)
+			"Vertical Variation" = 6
+
+			[repurposes.prismarine_caves.clusters.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+				[repurposes.prismarine_caves.clusters.biomes.tags]
+					"Biome Tags" = ["minecraft:has_structure/ocean_monument"]
+					"Is Blacklist" = false
+
+				#Biome names this should spawn in. Must match both this and 'types' to spawn.
+				[repurposes.prismarine_caves.clusters.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[repurposes.volcanic_rocks]
+		#Set to false to make Blackstone generate over Basalt in an instance where both types are spawning at the same place. The default is that Basalt generates over Blackstone.
+		"Basalt Has Priority" = true
+
+		[repurposes.volcanic_rocks.blocks_to_replace]
+			#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension, do "block|dimension".
+			Blocks = ["minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:tuff", "minecraft:deepslate", "quark:limestone", "quark:jasper", "quark:slate"]
+
+		[repurposes.volcanic_rocks.blackstone_clusters]
+			#Allowed values: [0,)
+			Rarity = 3
+			"Min Y Level" = -60
+			"Max Y Level" = -10
+			#Allowed values: [0,)
+			"Horizontal Size" = 20
+			#Allowed values: [0,)
+			"Vertical Size" = 12
+			#Allowed values: [0,)
+			"Horizontal Variation" = 6
+			#Allowed values: [0,)
+			"Vertical Variation" = 2
+
+			[repurposes.volcanic_rocks.blackstone_clusters.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+				[repurposes.volcanic_rocks.blackstone_clusters.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				#Biome names this should spawn in. Must match both this and 'types' to spawn.
+				[repurposes.volcanic_rocks.blackstone_clusters.biomes.biomes]
+					Biomes = [""]
+					"Is Blacklist" = true
+
+		[repurposes.volcanic_rocks.basalt_clusters]
+			#Allowed values: [0,)
+			Rarity = 3
+			"Min Y Level" = -60
+			"Max Y Level" = -10
+			#Allowed values: [0,)
+			"Horizontal Size" = 20
+			#Allowed values: [0,)
+			"Vertical Size" = 12
+			#Allowed values: [0,)
+			"Horizontal Variation" = 6
+			#Allowed values: [0,)
+			"Vertical Variation" = 2
+
+			[repurposes.volcanic_rocks.basalt_clusters.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+				[repurposes.volcanic_rocks.basalt_clusters.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				#Biome names this should spawn in. Must match both this and 'types' to spawn.
+				[repurposes.volcanic_rocks.basalt_clusters.biomes.biomes]
+					Biomes = [""]
+					"Is Blacklist" = true
+
+	[repurposes.coral_reef_sponges]
+		Chance = 8
+		"Min Patch Size" = 6
+		"Max Patch Size" = 10
+		Spread = 5
+
+		[repurposes.coral_reef_sponges.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+			#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
+			[repurposes.coral_reef_sponges.biomes.tags]
+				"Biome Tags" = []
+				"Is Blacklist" = true
+
+			#Biome names this should spawn in. Must match both this and 'types' to spawn.
+			[repurposes.coral_reef_sponges.biomes.biomes]
+				Biomes = ["minecraft:warm_ocean"]
+				"Is Blacklist" = false

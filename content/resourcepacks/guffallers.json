@@ -1,0 +1,23 @@
+{
+  "name": "Guffallers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "mC4MqL10",
+      "slug": "guffallers",
+      "versionId": "UDuIOvCn",
+      "versionNumber": "2.0",
+      "filename": "Guffallers v2.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/mC4MqL10/versions/UDuIOvCn/Guffallers%20v2.0.zip",
+      "sha1": "081eb12c43aaebc0cea09d0a46c3a08fc558eed0",
+      "sha512": "50e2413550608a796f8169d25dedc3c5c25b2199148f1f4d9c6da9b27a4789edf175a9dffd15ae4c08748429ba9923e08b65a4d24d75c194e754dd94afa19af5",
+      "fileSize": 648246
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

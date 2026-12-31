@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:enchanted_maple",
+	"type": "remi:regex",
+	"regex": "cluttered.*maple.*"
+}

@@ -1,0 +1,35 @@
+{
+  "type": "artisan_machines:loom",
+  "chanced_results": [
+    {
+      "chance": 1,
+      "stacks": {
+        "identifier": "malum:soulwoven_silk",
+        "count": 4
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "malum:hex_ash"
+    },
+    {
+      "item": "malum:hex_ash"
+    },
+    {
+      "item": "malum:hex_ash"
+    },
+    {
+      "item": "malum:hex_ash"
+    },
+    {
+      "item": "creaturefeature:dream_silk"
+    },
+    {
+      "item": "creaturefeature:dream_silk"
+    }
+  ],
+  "processing_hours": 4,
+  "rank": 0,
+  "required_upgrades": []
+}

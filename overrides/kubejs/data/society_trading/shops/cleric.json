@@ -1,0 +1,131 @@
+{
+  "shop_id": "cleric",
+  "name": {
+    "translate": "shop.society_trading.cleric"
+  },
+  "appearance": {
+    "display_type": "thin",
+	"texture": "minecraft:textures/block/smithing_table_side",
+    "purchase_sound": "block.enchantment_table.use",
+    "purchase_sound_volume": 2.0,
+    "vary_purchase_sound": true
+  },
+  "villager_profession": "cleric",
+  "hidden_from_selector": true,
+  "jei_catalyst": {
+    "id": "minecraft:brewing_stand"
+  },
+  "selector_weight": -20,
+  "trades": [
+  {
+	  "offer": {
+		  "id": "minecraft:glass_bottle",
+		  "count": 28
+	  },
+	  "request": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 5
+	  },
+	  "trade_id": "cleric_buy_bottle"
+  },
+  {
+	  "offer": {
+		  "id": "minecraft:bowl",
+		  "count": 28
+	  },
+	  "request": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 5
+	  },
+	  "trade_id": "cleric_buy_bowl"
+  },
+  {
+	  "offer": {
+		  "id": "minecraft:redstone",
+		  "count": 12
+	  },
+	  "request": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 5
+	  },
+	  "trade_id": "cleric_buy_redstone"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "minecraft:lapis_lazuli",
+		  "count": 4
+	  },
+	  "trade_id": "cleric_sell_lapis"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "minecraft:emerald",
+		  "count": 2
+	  },
+	  "trade_id": "cleric_sell_emerald"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "minecraft:diamond",
+		  "count": 3
+	  },
+	  "trade_id": "cleric_sell_diamond"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "minecraft:rotten_flesh",
+		  "count": 12
+	  },
+	  "trade_id": "cleric_sell_rotten"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "minecraft:bone",
+		  "count": 16
+	  },
+	  "trade_id": "cleric_sell_bone"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 1
+	  },
+	  "request": {
+		  "id": "malum:hex_ash",
+		  "count": 6
+	  },
+	  "trade_id": "cleric_sell_hexash"
+  },
+  {
+	  "offer": {
+		  "id": "reliable_requiem:crystal_shard",
+		  "count": 3
+	  },
+	  "request": {
+		  "id": "malum:soulwoven_silk",
+		  "count": 1
+	  },
+	  "trade_id": "cleric_sell_soulsilk"
+  }
+  ]
+}

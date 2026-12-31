@@ -1,0 +1,7 @@
+{
+	"item.knightlib.small_essence": "Enchantvis",
+	"item.knightlib.great_essence": "Greater Enchantvis",
+	"tooltip.item.knightlib.great_essence": "§8§oEnough to animate a golem?",
+  "tooltip.item.knightlib.small_essence": "§8§oCrude and volatile artificial Spirit.",
+  "tooltip.item.knightlib.empty_grail": "§8§oFill it with enchantvis."
+}

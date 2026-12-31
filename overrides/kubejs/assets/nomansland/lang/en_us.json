@@ -1,0 +1,17 @@
+{
+	"item.nomansland.resin": "Sap",
+	"item.nomansland.resin_oil_bottle": "Sap Oil Bottle",
+	"item.nomansland.bandage": "Cloth",
+	"item.nomansland.antidote_bandage": "Antidote Cloth Wrap ",
+	"item.nomansland.bandage.effect.harming": "Harming Cloth Wrap ",
+  "item.nomansland.bandage.effect.healing": "Healing Cloth Wrap ",
+  "item.nomansland.bandage.effect.infested": "Infestation Cloth Wrap ",
+  "item.nomansland.bandage.effect.leaping": "Leaping Cloth Wrap ",
+  "item.nomansland.bandage.effect.swiftness": "Swiftness Cloth Wrap ",
+  "item.nomansland.bandage.effect.turtle_master": "Turtle Master Cloth Wrap ",
+  "item.nomansland.bandage.effect.wind_charged": "Wind Charging Cloth Wrap ",
+  "item.nomansland.bandage.with_effect": "%s Cloth Wrap ",
+  "item.nomansland.medicinal_bandage": "Medicinal Cloth Wrap ",
+  "item.nomansland.warding_bandage": "Warding Cloth Wrap ",
+  "nomansland.subtitle.item.bandage.wrap": "Cloth wraps"
+}

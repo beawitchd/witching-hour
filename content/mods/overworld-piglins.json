@@ -1,0 +1,23 @@
+{
+  "name": "Overworld Piglins",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jKFstkn1",
+      "slug": "overworld-piglins",
+      "versionId": "WSHayLF0",
+      "versionNumber": "1.21.1-1.8-fabric+forge+neo",
+      "filename": "overworldpiglins-1.21.1-1.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jKFstkn1/versions/WSHayLF0/overworldpiglins-1.21.1-1.8.jar",
+      "sha1": "a4c521f2ad34625414b57f74caf1d6b1ea8aeb6c",
+      "sha512": "ff1d3ec7267b95be6fb2e0490bf75056d03c1d23cda6c771b9d10fea4c3fc0c804e73223e61c0aad8fe7e68cb3465e339394c9438dc619aec627b7755e74e568",
+      "fileSize": 33514
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

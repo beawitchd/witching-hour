@@ -1,0 +1,29 @@
+{
+  "type": "artisan_machines:loom",
+  "chanced_results": [
+    {
+      "chance": 1,
+      "stacks": {
+        "identifier": "hexerei:infused_fabric_block",
+        "count": 4
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "tag": "minecraft:wool"
+    }
+  ],
+  "processing_hours": 1,
+  "rank": 0,
+  "required_upgrades": []
+}

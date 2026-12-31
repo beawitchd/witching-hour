@@ -1,0 +1,26 @@
+{
+  "block.artisan_machines.mushroom_log": "Essence Anchor",
+  "block.artisan_machines.oil_maker": "Alchemist's Distiller",
+  
+  "emi.category.artisan.loom" : "Weaving",
+  "emi.category.artisan.aging_cask" : "Cask Aging",
+  "emi.category.artisan.ancient_cask" : "Ancient Aging",
+  "emi.category.artisan.seed_maker" : "Seed Making",
+  "emi.category.artisan.bait_maker" : "Bait Making",
+  "emi.category.artisan.cheese_press" : "Cheese Pressing",
+  "emi.category.artisan.crystalarium" : "Crystalariuminizationing",
+  "emi.category.artisan.dehydrator" : "Dehydration",
+  "emi.category.artisan.deluxe_worm_farm" : "Deluxe Worm Farming",
+  "emi.category.artisan.fish_smoker" : "Smoking",
+  "emi.category.artisan.mayonnaise_machine" : "Mayonnaise Machining (MM for short)",
+  "emi.category.artisan.oil_maker" : "Alchemical Distillation",
+  "emi.category.artisan.preserves_jar" : "Preserving (in a jar)",
+  "emi.category.artisan.recycling_machine" : "Recycling",
+  "emi.category.artisan.wine_keg" : "Whining",
+  "emi.category.artisan.charging_rod" : "Rod Charging",
+  "emi.category.artisan.espresso_machine" : "Espresso Making",
+  "emi.category.artisan.tapper" : "Tapping",
+  "emi.category.artisan.mushroom_log" : "Essence Siphoning",
+  "emi.category.artisan.hopper_fuel" : "Hopper Fuel"
+
+}

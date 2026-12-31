@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:tainted_rock",
+	"type": "remi:regex",
+	"regex": "^.*tainted_rock.*$"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Kobolds with Jobs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "awZScQsg",
+      "slug": "kobolds-with-jobs",
+      "versionId": "vw22Hhr8",
+      "versionNumber": "1.1",
+      "filename": "Kobolds with Jobs.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/awZScQsg/versions/vw22Hhr8/Kobolds%20with%20Jobs.zip",
+      "sha1": "24b5b4caf664daf40b546a79058459973c3f6b41",
+      "sha512": "ff4526a82638b7c1db8492889daca38be320c36b78970cea5a15c3541f4b236a932a12dbc6787a2383ce3d670cad20d31c2c9cd91a6de64e58c091778ba70c38",
+      "fileSize": 134565
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

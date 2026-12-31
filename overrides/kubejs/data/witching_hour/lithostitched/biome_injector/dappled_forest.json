@@ -1,0 +1,8 @@
+{
+  "type": "lithostitched:replace_fully",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "hybrid_beta:autumnal_forest"
+  ],
+  "replacement": "minecraft:dappled_forest"
+}

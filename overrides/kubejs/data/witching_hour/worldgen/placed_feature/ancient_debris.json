@@ -1,0 +1,24 @@
+{
+  "feature": "witching_hour:ancient_debris",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "max_inclusive": {
+          "absolute": 50
+        },
+        "min_inclusive": {
+          "absolute": -40
+        },
+        "plateau": 16
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

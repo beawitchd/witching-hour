@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:tools",
+	"type": "remi:group",
+	"contents": ["nomansland:ritual_pick", "minecraft:flint_and_steel", "minecraft:shears", "minecraft:netherite_hoe", "minecraft:brush", "spicedcider:copper_hammer", "minecraft:netherite_axe", "minecraft:diamond_axe", "minecraft:copper_axe", "minecraft:stone_axe", "minecraft:netherite_shovel", "minecraft:diamond_shovel", "minecraft:copper_shovel", "minecraft:stone_shovel", "minecraft:diamond_hoe", "minecraft:copper_hoe", "minecraft:stone_hoe", "manual_labour:pestle", "malum:soul_stained_steel_axe", "malum:soul_stained_steel_shovel", "malum:soul_stained_steel_hoe", "minecraft:spyglass", "minecraft:fishing_rod", "manual_labour:ladle"]
+}

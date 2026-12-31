@@ -1,0 +1,23 @@
+{
+  "name": "What Durability?",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "lKY2kyjj",
+      "slug": "what-durability",
+      "versionId": "jlXritl6",
+      "versionNumber": "1.21.1-2.1-fabric+forge+neo",
+      "filename": "whatdurability-1.21.1-2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lKY2kyjj/versions/jlXritl6/whatdurability-1.21.1-2.1.jar",
+      "sha1": "3a226664f365d6df686d792d2919a6343953acc0",
+      "sha512": "d4af24d52a01257c9a9f92c44e30e2726f66625e593fc3eac1d70ea32a37acd92b9eeb3c8bbd762442d54ce64cf4c3104f5ef13254b13b8d52358c99819aa3f3",
+      "fileSize": 64964
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

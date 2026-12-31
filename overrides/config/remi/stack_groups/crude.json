@@ -1,0 +1,5 @@
+{
+	"id": "witching_hour:crude",
+	"type": "remi:group",
+	"contents": ["nomansland:crude_trapdoor", "nomansland:crude_door", "nomansland:wooden_platform_stairs", "nomansland:wooden_platform"]
+}

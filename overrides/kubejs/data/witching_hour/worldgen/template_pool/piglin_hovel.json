@@ -1,0 +1,15 @@
+{
+  "name": "witching_hour:piglin_hovel",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+		"location": "witching_hour:piglin_hovel",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "chainHangAmount": 6.0,
+  "maxChainRange": 99,
+  "quality": 5,
+  "showToolTip": true,
+  "showRangeWarningHud": true,
+  "collisionsEnabled": true,
+  "hangingBlockCollisions": true,
+  "chainWobble": true,
+  "chainSlowdown": true,
+  "debugDraw": false
+}

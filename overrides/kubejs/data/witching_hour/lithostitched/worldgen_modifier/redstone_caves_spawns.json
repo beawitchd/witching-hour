@@ -1,0 +1,17 @@
+{
+  "type": "lithostitched:add_biome_spawns",
+  "biomes": "subterrous:redstone_caves",
+  "spawners": [
+  {
+    "type": "creaturefeature:powder_skull",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 3
+  },
+  {
+    "type": "creaturefeature:machination",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 2
+  }]
+}

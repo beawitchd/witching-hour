@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Requiem",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "a744zhJU",
+      "slug": "reliable-requiem",
+      "versionId": "v8s1mlE2",
+      "versionNumber": "2.2.0+1.21.1-neoforge",
+      "filename": "reliable_requiem-2.2.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/a744zhJU/versions/v8s1mlE2/reliable_requiem-2.2.0%2B1.21.1-neoforge.jar",
+      "sha1": "b88f365b2600ed2354cf0326f66c5e81f61a5661",
+      "sha512": "659753a80768cf98aac4afb50ac0437cfcef21e645ca99050e69463ff43c7149375b4545789cf98f015d8b13891b2652d2becd4db8a3a14e6eaffb693e65bbf5",
+      "fileSize": 88691
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

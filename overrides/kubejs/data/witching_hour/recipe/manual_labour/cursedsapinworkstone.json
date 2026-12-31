@@ -1,0 +1,18 @@
+{
+  "type": "manual_labour:workstone",
+  "ingredients": [
+    {
+      "item": "malum:cursed_sap"
+    },
+    {
+      "tag": "manual_labour:hammers"
+    }
+  ],
+  "results": [
+    {
+      "id": "malum:cursed_sapball",
+	  "count": 2,
+      "chance": 1.0
+    }
+  ]
+}

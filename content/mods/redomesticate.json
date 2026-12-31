@@ -1,0 +1,23 @@
+{
+  "name": "Redomesticate",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4QTKALKe",
+      "slug": "redomesticate",
+      "versionId": "f9Pjx6Ue",
+      "versionNumber": "2.2.1+1.21.1-neoforge",
+      "filename": "redomesticate-2.2.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4QTKALKe/versions/f9Pjx6Ue/redomesticate-2.2.1%2B1.21.1-neoforge.jar",
+      "sha1": "7ce6e5780e596ce0a0c66b95bea3083dd440eda3",
+      "sha512": "c16a738bc239e001729bfd832f75af2a954c2092b687152e5f6be5c5d0412772c7326b6763b6e60d24c4824d049d5c39c699da3751b2750c3fc87b65e95b12b4",
+      "fileSize": 1035728
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

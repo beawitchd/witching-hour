@@ -1,0 +1,23 @@
+{
+  "name": "Raven Phantoms",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Dr0NPFVV",
+      "slug": "raven-phantoms",
+      "versionId": "441eVV3m",
+      "versionNumber": "2.0.0",
+      "filename": "Raven Phantoms v2.0.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/Dr0NPFVV/versions/441eVV3m/Raven%20Phantoms%20v2.0.0.zip",
+      "sha1": "840f4b7550e4c6141d7d1758972a45411efc1f1d",
+      "sha512": "887210ea542d52dff7820e4f420f1a826db908ef3e46106d430de4671e1a987cd925804fc83515a23f44d59481028c9e418e55d362ff46c89597501a9bc2dc77",
+      "fileSize": 1312243
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

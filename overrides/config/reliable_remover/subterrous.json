@@ -1,0 +1,10 @@
+[
+{
+	"action": "remove",
+	"mod": ["caverns_and_chasms", "farmersdelight", "delicate_dyes", "bountifulfares", "alteration"]
+},
+{
+	"action": "remove",
+	"items": ["tinymultiblocklib:test_block", "subterrous:wolfram_pickaxe", "tinymultiblocklib:diamond_structure", "tinymultiblocklib:ghost_block_item", "tinymultiblocklib:simple_multiblock"]
+}
+]

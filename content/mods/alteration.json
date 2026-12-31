@@ -1,0 +1,22 @@
+{
+  "name": "Alteration",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1830088",
+      "slug": "alteration",
+      "versionId": "10087142",
+      "versionNumber": "Alteration 2.1.0 Neoforge 1.21.1",
+      "filename": "alteration-2.1.0-neoforge-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10087/142/alteration-2.1.0-neoforge-1.21.1.jar",
+      "sha1": "3ccd5be1e014a693d81677d82796026100219ab5",
+      "fileSize": 460756
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

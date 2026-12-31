@@ -1,0 +1,26 @@
+{
+  "name": "Fancy Tab Sections",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "K0NYarUG",
+      "slug": "fancytabsections",
+      "versionId": "eYkZTDV9",
+      "versionNumber": "7.0-NEOFORGE-1.21.1",
+      "filename": "fancytabsections-7.0-NEOFORGE-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/K0NYarUG/versions/eYkZTDV9/fancytabsections-7.0-NEOFORGE-1.21.1.jar",
+      "sha1": "99add70c3e9ed7f245e3a78eb1d839a08893b490",
+      "sha512": "9908f91c279f1014e04e2492b1b978087dcc567b4f26628bd40190a44827ebf8e576ff3cf297679c16536b15dc06871c5354c197a399d43b28ca27eef78d61bd",
+      "fileSize": 117791
+    }
+  },
+  "dependents": [
+    "h2jXvxNR",
+    "jdQphBVF"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

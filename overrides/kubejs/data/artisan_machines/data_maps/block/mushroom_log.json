@@ -1,0 +1,53 @@
+{
+  "replace": true,
+  "values": {
+    "malum:block_of_blazing_quartz": {
+      "priority": 1,
+      "result": {
+        "chance": 0.33,
+        "stacks":
+          {
+            "count": 5,
+            "identifier": "malum:infernal_spirit"
+          },
+		  "stop_on_success": false
+      }
+    },
+	"malum:block_of_warp_flux": {
+      "priority": 2,
+      "result": {
+        "chance": 0.33,
+        "stacks":
+          {
+            "count": 5,
+            "identifier": "malum:eldritch_spirit"
+          },
+		  "stop_on_success": false
+      }
+    },
+	"malum:block_of_living_flesh": {
+      "priority": 3,
+      "result": {
+        "chance": 0.33,
+        "stacks":
+          {
+            "count": 5,
+            "identifier": "malum:wicked_spirit"
+          },
+		  "stop_on_success": false
+      }
+    },
+	"malum:block_of_astral_weave": {
+      "priority": 4,
+      "result": {
+        "chance": 0.33,
+        "stacks":
+          {
+            "count": 5,
+            "identifier": "malum:aerial_spirit"
+          },
+		  "stop_on_success": false
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "companions:soul_furnace",
+  "input": {
+    "item": "malum:sacred_spirit"
+  },
+  "required_charges": 1,
+  "process_time": 50,
+  "result_item": "malum:hex_ash",
+  "result_count": 5
+}

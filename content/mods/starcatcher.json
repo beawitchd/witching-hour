@@ -1,0 +1,23 @@
+{
+  "name": "Starcatcher",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "h2jXvxNR",
+      "slug": "starcatcher",
+      "versionId": "zoQb0mBB",
+      "versionNumber": "6.5-NEOFORGE-1.21.1",
+      "filename": "starcatcher-6.5-NEOFORGE-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/h2jXvxNR/versions/zoQb0mBB/starcatcher-6.5-NEOFORGE-1.21.1.jar",
+      "sha1": "646573224f4ca073c2281f31972857f360ebe8c1",
+      "sha512": "0604469cf37590d422d69317571e752b91d42cc7e5675dbd476b680059a5c48c798c67e9204a7b8a863c28ab34c164cf7ef414ad312738b5bfda91c9c46347b4",
+      "fileSize": 7263881
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
